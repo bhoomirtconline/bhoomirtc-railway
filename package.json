@@ -1,0 +1,8 @@
+{
+  "name": "bhoomirtc-row78",
+  "version": "1.0.0",
+  "description": "Bhoomi RTC guide site — Row 78 static pages served on Railway",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}

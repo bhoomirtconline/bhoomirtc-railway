@@ -1,0 +1,144 @@
+======================================================================
+FILE: row78-8b/index.html
+TITLE: Mutation on Your Karnataka RTC: How the Owner's Name Changes After a Sale, Gift or Inheritance | Bhoomi RTC Online
+H1: Mutation on Your Karnataka RTC: How the Owner's Name Changes After a Sale, Gift or Inheritance
+======================================================================
+Mutation on Your Karnataka RTC: How the Owner's Name Changes After a Sale, Gift or Inheritance
+A land record is a slow document. A sale can finish in a day, a gift in an afternoon, and a father can pass away in the night — yet the RTC keeps showing the old holder's name for months afterwards, until somebody asks for it to be changed. That change is called a mutation, and it is the step most families forget. Without it, the record names a person who no longer owns the land, and every paper that follows — tax, loan, crop entry — goes to the wrong name. This guide walks through the three ways a name moves on the RTC, and the papers each one needs. You can open your own record on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/].
+[IMAGE]
+Why the name does not move by itself
+The RTC is a record of what the revenue office has been told, not a mirror of the world. A registered sale deed tells the sub-registrar's office that ownership moved, but the revenue office hears nothing until a mutation is filed. The same is true of a gift and of a death: the event happens, the papers exist, and the RTC stays exactly as it was. Nothing in the system watches for these events and updates the record on its own.
+After a sale: deed first, mutation second
+When land is sold, the buyer registers the sale deed and then files for mutation with the village accountant. The file carries the registered deed, the encumbrance certificate and the RTC as it stands. The village accountant prepares the entry, the revenue inspector checks it, and the tahsildar passes the order. Only then does the buyer's name appear on the RTC. A buyer who stops at registration has bought the land but not the record — and the record is what the next buyer, the bank and the tax office all read.
+After a gift: the same road, a different deed
+A gift of land works the same way, with a gift deed in place of a sale deed. The person who receives the gift files the mutation, carrying the registered gift deed and the RTC. The office treats a gift exactly like a sale for this purpose: the holder changes, the land does not. The common mistake is to think a gift within the family needs no paper at all — it needs the same mutation, filed the same way, or the giver's name stays on the record for years.
+After a death: the heirs must come forward
+When the holder dies, the land passes to the heirs, but the RTC still shows the dead person's name until the heirs file a mutation. The file carries the death certificate, the legal heir certificate, and the RTC. If there is a will, it goes with the file; if there is none, the heirs file together. The office then enters the heirs' names. Families that wait — because the land is still farmed together, because nobody wants to start the paper — often find, years later, that a loan or a sale is blocked by a name that should have changed long ago.
+TABLE
+How the name changes | The paper that starts it | Who files the mutation
+Sale | Registered sale deed | The buyer
+Gift | Registered gift deed | The person who received the gift
+Inheritance | Death certificate and legal heir certificate | The heirs, together
+What happens when nobody files
+A mutation that is never filed does not stay harmless. Tax notices keep going to the old holder. A bank that checks the RTC before a loan finds a name that does not match the applicant and stops the file. A buyer who wants the land next finds a holder who cannot sign, because the person on the record is dead or has already sold. And if the land is sold again, the chain of holders on the RTC breaks — the new buyer cannot show how the land reached them. Every one of these troubles is fixed by filing the mutation when the event happens, not years later.
+A sale, a gift and a death all change who owns the land. Only a mutation changes who the record names. File it when the event happens, and the RTC will say what is true. Open your record on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/] and check whose name it shows today.
+
+======================================================================
+FILE: row78-8b/check-rtc.html
+TITLE: Before You Pay the Token Advance: Checking the RTC in Ten Minutes | Bhoomi RTC Online
+H1: Before You Pay the Token Advance: Checking the RTC in Ten Minutes
+======================================================================
+Before You Pay the Token Advance: Checking the RTC in Ten Minutes
+The token advance is the moment a land deal stops being talk. Once the money is paid, getting it back means an argument, and arguments over advances end in the panchayat or the police station. Ten minutes with the RTC, before the advance is paid, can stop all of that. Here is what to check, in order, while the seller waits. Open the live record on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/].
+[IMAGE]
+First, the name against the seller
+Put the seller's identity papers beside the RTC and read the holder's name on the record. The two must match, letter for letter. If the RTC names the seller's father, or a brother, the seller cannot sell alone — the holder on the record must sign, or a mutation must move the name first. An advance paid to a man whose name is not on the record is an advance paid to the wrong person.
+Second, the extent against the deed
+Read the extent on the RTC and compare it with the sale deed the seller shows. The figures must agree. If the deed claims more land than the RTC shows, the seller is selling ground the record does not give them. If the RTC shows more than the deed, part of the land is not in the sale at all. Either way, stop and ask — the advance should wait until the figures agree.
+Third, the kharab against the price
+The price the seller quotes is usually for the whole extent, but the kharab is ground you cannot farm. Take the extent, subtract the kharab, and work out the price on the cultivable area that is left. If the seller's price only makes sense on the full extent, the land is dearer than it looks. Agree the price on the cultivable ground, and write that figure down before the advance is paid.
+Fourth, a mutation still pending
+Ask the village accountant, or check at the taluk office, whether any mutation is pending on the survey number. A pending mutation means the holder on the RTC is about to change — and the person selling to you may not be the person the record will name next week. Never pay an advance on a survey number with a mutation in progress unless you know exactly what that mutation will do.
+Pay the advance only on paper
+When the checks pass, pay the advance by bank transfer or cheque, never in cash, and take a written receipt that names the survey number, the village, the amount and the date. A receipt turns the advance into a fact. Cash leaves no trace, and a seller who denies the advance later cannot be answered without one. Ten minutes of checking and a receipt: that is the whole protection a buyer needs before the money moves.
+An advance is easy to pay and hard to recover. Check the name, the extent, the kharab and the pending mutation first — and pay only on paper.
+
+======================================================================
+FILE: row78-8b/mutation-status.html
+TITLE: Your Father's Land, Your Name: Tracking a Mutation After Inheritance | Bhoomi RTC Online
+H1: Your Father's Land, Your Name: Tracking a Mutation After Inheritance
+======================================================================
+Your Father's Land, Your Name: Tracking a Mutation After Inheritance
+When a father dies, the heirs file the mutation and wait. Weeks pass, then months, and the RTC still shows the father's name. The land is farmed, the tax is paid, but the record will not move — and every office the heirs visit asks why the name on the paper is a dead man's. This guide follows a mutation filed after inheritance, step by step, so the heirs know where their file sits and what to ask. Start by looking at the record as it stands on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/].
+[IMAGE]
+The papers the heirs file
+The file begins with the death certificate and the legal heir certificate, which names every heir. With those goes the RTC as it stands, showing the father's name. If the father left a will, it goes in the file too. Every heir signs the application together — a file signed by one heir and not the others will wait, because the office cannot enter a name while another heir's claim is unanswered.
+Where the file travels
+The village accountant takes the file and prepares the mutation entry. The revenue inspector then verifies it — checking the death certificate, the heir certificate and the RTC against each other — and the tahsildar passes the final order. The file moves from desk to desk, and each desk can hold it: the accountant waiting for a paper, the inspector waiting for a visit, the tahsildar waiting for the notice period to end.
+The notice period, and why it takes time
+Before the order is passed, the office gives public notice, so anyone who disputes the inheritance can step forward. That wait is built into the process, and no officer can cut it short. When the heirs file, they should ask how long the notice runs — then they know the earliest day the order can pass, and they stop looking for it before then.
+How to ask where the file is
+The heirs should ask the village accountant, in person, which desk holds the file and what it is waiting for. The question to ask is exact: is a paper missing, is the notice period still running, or is the file waiting for the tahsildar's signature? A file that is waiting for a paper can be fixed the same day. A file that is waiting for a signature only needs patience. A file that nobody can find needs a written application, with the date of the first filing on it.
+When the heirs disagree
+The hardest stall is a disagreement among the heirs — one heir who will not sign, or two heirs who claim the same share. The revenue office cannot settle a family dispute; it can only record what the heirs agree. Until the heirs agree, or a court decides, the mutation waits and the father's name stays on the RTC. Settle the shares first, in writing, and the mutation follows.
+A mutation after inheritance is a file that travels from desk to desk, and the heirs' job is to know which desk holds it. Ask exactly what it waits for, and answer that — the name will follow.
+
+======================================================================
+FILE: row78-8b/irtc-download.html
+TITLE: The i-RTC for Court and Registration: Getting the Right Copy | Bhoomi RTC Online
+H1: The i-RTC for Court and Registration: Getting the Right Copy
+======================================================================
+The i-RTC for Court and Registration: Getting the Right Copy
+A dispute over land ends up in court, or a sale ends up at the registrar's office — and both places ask for the RTC. But the copy that satisfies a court is not always the copy that satisfies the registrar, and a litigant who carries the wrong one loses a hearing date. Here is which copy each place accepts, and how to get it. Your own record is on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/].
+[IMAGE]
+What the i-RTC is
+The i-RTC is the record as the portal holds it this morning — the same RTC, fetched over the internet and printed at home. It carries the village, the survey number, the holder, the extent, the kharab and the crop column, all as they stand right now. Its strength is its freshness: a court and a registrar both want a copy taken days before the hearing, not one that sat in a drawer since last year.
+What the court asks for
+A court hearing a land dispute usually accepts the i-RTC, but the judge may ask for the certified copy — the RTC Utara — when the record itself is disputed. The certified copy is the printed record the office stamps, and it carries the weight of the office behind it. If the other side claims the record is wrong, the certified copy is the one the court will read. Ask your lawyer which copy the hearing needs, and carry both if you are unsure.
+What the registrar asks for
+At the registrar's office, a sale deed is registered against the RTC, and the registrar checks the survey number, the holder's name and the extent on the record against the deed. A fresh print usually serves, but the registrar may call for the stamped copy when the deed and the record disagree, or when the land has passed through several hands. That stamped copy — the RTC Utara — is issued at the taluk office or the Bhoomi Kendra for a small fee, and it takes a day or two to come through, so apply well before the registration date.
+How to download the i-RTC
+On the portal, pick the district, taluk, hobli and village, key in the survey number, and the record appears on screen. Save the file and print it, and staple the download slip to it — the slip shows the day the record was pulled. Before you file it anywhere, read the printout through: village, survey number, holder and extent should all agree with the papers you already carry. A printout with a wrong number in it is worse than no printout at all.
+If the portal will not give it
+When the portal refuses — the sign-in fails, or the payment goes through without a download — write down the exact message on the screen, wait, and try again later in the day. Do not hammer the same button; a payment that seems lost can still confirm and charge twice. If a hearing is close, skip the portal and ask the taluk office for the stamped copy instead — the office copy never needs the website to work.
+The court and the registrar both read the record, but they do not always read the same copy. Carry the fresh download, and the certified copy when the record is disputed — and check both before you file.
+
+======================================================================
+FILE: row78-8b/kharab-portion.html
+TITLE: Kharab Cuts the Price: How the Uncultivable Portion Changes What You Pay | Bhoomi RTC Online
+H1: Kharab Cuts the Price: How the Uncultivable Portion Changes What You Pay
+======================================================================
+Kharab Cuts the Price: How the Uncultivable Portion Changes What You Pay
+Every seller quotes a price per acre, and every buyer hears the number and multiplies it by the extent on the RTC. But the extent includes the kharab — the rock, the stream bed, the cart track, the nala — and that ground grows nothing. A buyer who pays the full rate on the full extent pays crop-land money for rock. Here is how to work out the real price before you agree. Check the figures on your own record on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/].
+[IMAGE]
+What kharab is, in plain words
+Kharab is the part of a survey number that cannot be cultivated. It is the rock outcrop, the stream bed, the cart track that cuts across the field, the low ground where water stands. The RTC shows it as a separate figure beside the extent, because the revenue office taxes the holder on the cultivable ground, not on the rock. A survey number of ten acres with two acres of kharab is eight acres of farm and two acres of ground that will never carry a crop.
+The sum every buyer should do
+Take the extent and subtract the kharab. What is left is the cultivable area — the ground that can actually be farmed. Now take the seller's price and divide it by the cultivable area, not by the extent. That is the real rate per acre. If the seller asks twelve lakh for ten acres with two of kharab, the real rate is twelve lakh for eight acres — a lakh and a half per cultivable acre, not a lakh and twenty thousand. Work it out on paper, in front of the seller, before the price is agreed.
+Kharab on the ground against kharab on the paper
+Walk the land before you trust the figure. The kharab on the RTC was measured years ago, and the ground changes: a stream shifts, a track widens, a rocky patch is cleared and levelled. If the ground shows less kharab than the paper, the land is worth more than the record suggests — and the buyer can ask for the kharab to be re-measured. If the ground shows more, the price should fall. The walk settles what the paper cannot.
+When the kharab figure is wrong
+If the kharab on the RTC does not match the ground — a patch that was cleared years ago still counted, or a new stream bed never entered — the fix is at the taluk office, with a survey. The surveyor measures the parcel again, and the corrected kharab is entered on the record. Do this before the sale, not after: a buyer who pays on a wrong kharab figure cannot get the money back by correcting the record later.
+The mistake that costs the most
+The costliest mistake is to agree the price first and read the kharab afterwards. Once the price is agreed and the advance is paid, the seller has no reason to accept a lower figure, and the buyer has no paper to stand on. Read the kharab before the price is discussed, work out the cultivable area, and let that figure set the price. The rock does not negotiate — but the buyer who counts it first does not have to.
+The extent is the headline; the kharab is the truth. Subtract it first, price what is left, and the land will cost what it is worth.
+
+======================================================================
+FILE: row78-8b/find-survey-number.html
+TITLE: You Only Know the Owner's Name: Finding the Survey Number Without Papers | Bhoomi RTC Online
+H1: You Only Know the Owner's Name: Finding the Survey Number Without Papers
+======================================================================
+You Only Know the Owner's Name: Finding the Survey Number Without Papers
+Sometimes the only thing a family remembers is a name — the grandfather who held the land, or the neighbour who farmed beside it. No deed survives, no old RTC, no number written anywhere. A name alone feels like nothing to search with, but the village keeps its records by name as well as by number, and the name is enough to start. The record itself opens on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/]; the map that carries it is the [LINK village map -> https://bhoomirtckarnataka.com/karnataka-village-map/].
+[IMAGE]
+Start with the name in the village
+Go to the village and ask for the holder by name — the village accountant keeps the records of every holder in the village, and a name the village knows is a name the register holds. Tell the accountant the holder's name and the village, and ask which survey numbers stand against that name. One holder often holds more than one number, so ask for the full list, and pick the one that matches the land you mean.
+The Akarband, the village register
+The Akarband is the village register, and it lists every survey number in the village with its holder, its extent and its assessment. The taluk office holds it, and the village accountant works from it. With the holder's name, the accountant can read the Akarband and give you the survey numbers against that name — the numbers, the extents, and which of them carry kharab. That list is the answer to a name-only search.
+From the number to the map
+Once you have a survey number, open the village map and find the parcel with that number written inside it. The map draws every parcel in the village, and the shape of the parcel — its roads, its stream, its neighbour plots — tells you where it sits. If the list gave you three numbers, the map shows three parcels; the one beside the road you remember, or behind the house you know, is yours.
+Walk the parcel and match it
+A number on a map is not yet proof. Walk to the parcel the map shows and look at the ground: the shape of the boundary, the road beside it, the patch of kharab the record mentions. If the ground matches the map, and the map matches the number, and the number matches the name in the Akarband, the chain is complete. If any link breaks, go back to the accountant with what you found — the register will show where the chain went wrong.
+Confirm it before you use it
+Before that number goes on any paper — a sale deed, a loan form, a mutation application — carry it to the taluk office or the Bhoomi Kendra and have the office confirm it. State the village and the number, and ask who the office shows as holder. When the answer is the name you began with, the chain is proven and the number is safe to use.
+A name is enough to start. The village register turns the name into numbers, the map turns the numbers into ground, and the office confirms the chain. No papers are needed to begin — only the name.
+
+======================================================================
+FILE: row78-8b/b-khata.html
+TITLE: Before You Buy That Plot: A-Khata or B-Khata, and How to Tell | Bhoomi RTC Online
+H1: Before You Buy That Plot: A-Khata or B-Khata, and How to Tell
+======================================================================
+Before You Buy That Plot: A-Khata or B-Khata, and How to Tell
+A buyer walks a layout, likes a plot, and hears the seller say the papers are clear. But the papers have two registers, and the plot sits in one of them — A-Khata or B-Khata — and the difference decides the price, the loan and the future of the plot. The seller may not say which one it is. Here is how the buyer finds out before paying. The record behind it opens on [LINK rtc bhoomi online -> https://bhoomirtckarnataka.com/], and the [LINK Khata record -> https://bhoomirtckarnataka.com/karnataka-khata-extract-a-khata-vs-b-khata/] shows how the two registers differ.
+[IMAGE]
+The two registers, in one line
+Two registers hold the town's properties. The A register lists plots on layouts the planning authority has approved. The B register lists the rest — plots carved out of old farmland, or layouts that were never put before the authority. Both entries describe real plots with real holders. Only the approval differs, and that approval is the first thing a bank and a future buyer will look for.
+How to check which register a plot sits in
+Ask the seller for the Khata extract — the certificate that says which register the property sits in — and read it yourself. Then take the extract to the local office and confirm it: the office holds the register, and it will tell you whether the plot is A or B. Never take the seller's word for it. A seller who will not show the extract is a seller who already knows the answer.
+What B-Khata means for the buyer
+A B-Khata plot can be bought, sold and lived on like any other. Where it differs is borrowing: the bank's valuer marks the plot down for the missing approval, and the bank advances a smaller part of that marked-down value. The plot also fetches less when the buyer's own turn comes to sell. That does not make B-Khata land bad — it makes it cheaper, and the price the buyer pays should be the cheaper one.
+Conversion, and when it is worth it
+The B entry can shift to the A register when the layout wins approval and the betterment charges are settled — the authority issues a conversion order, and the plot moves across. After that, the plot borrows at the full rate and sells at the full price. A buyer who means to build and borrow should find out, before paying, whether the layout can win that approval and what the charges come to. When conversion is possible, it can follow the purchase; when it is not, the plot stays where it is, and the price must show it.
+The price, and how the register sets it
+Two plots side by side, one A and one B, do not cost the same. The A plot costs more because it borrows more and sells faster. The B plot costs less for the same reasons. A buyer who pays the A price for a B plot has overpaid on the day of the purchase, and no conversion later will give the money back. Check the register first, agree the price second, and let the register — not the seller's words — set the figure.
+A plot is not only its road and its size. It is also its register. Check whether it is A or B before you pay, price it for what it is, and convert it if you can.

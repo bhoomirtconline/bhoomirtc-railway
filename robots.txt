@@ -1,0 +1,4 @@
+# PLACEHOLDER — re-point to the ACTUAL Railway address from the dashboard before publish.
+User-agent: *
+Allow: /
+Sitemap: https://bhoomirtc.up.railway.app/sitemap.xml
